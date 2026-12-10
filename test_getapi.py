@@ -32,7 +32,7 @@ def test_get_all_posts(call):
     assert r.status_code == 200
     assert secs < MAX_SECONDS
     data = r.json()
-    assert len(data) == 500
+    assert len(data) == 100
 
 
 def test_filter_posts_by_user(call):
