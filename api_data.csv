@@ -1,0 +1,8 @@
+test_id,post_id,expected_status,why
+B1,0,404,just below the lowest valid id
+B2,1,200,lowest valid id
+B3,2,200,just above the lowest
+B4,99,200,just below the highest
+B5,100,200,highest valid id
+B6,101,404,just above the highest
+B7,-1,404,a negative id
